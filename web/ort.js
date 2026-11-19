@@ -171,7 +171,10 @@ export async function createRunner({ baseUrl = "../release/", threads = null, se
   let lm = null;
   if (hasLM) {
     const lmBuffer = assets.get(decode.lm);
-    if (new TextDecoder().decode(lmBuffer.slice(0, 8)) !== "MOTHLMB1") throw new Error("LM must use MOTHLMB1");
+    const lmMagic = new TextDecoder().decode(lmBuffer.slice(0, 8));
+    if (lmMagic !== "MOTHLMB1" && lmMagic !== "MOTHLMB2") {
+      throw new Error("LM must use MOTHLMB1 or MOTHLMB2");
+    }
     lm = loadLM(lmBuffer);
   }
 
