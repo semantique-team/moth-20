@@ -153,12 +153,16 @@ export async function createRunner({ baseUrl = "../release/", threads = null, se
       throw new Error(`${file}: missing or malformed sha256 hash`);
     }
   }
+  const budgetBytes =
+    Number.isInteger(config.budget_bytes) && config.budget_bytes > 0
+      ? config.budget_bytes
+      : 20_000_000;
   const assets = new Map();
   let totalBytes = configBuffer.byteLength;
   for (const file of new Set([...requiredFiles, "NOTICE", ...Object.keys(files)])) {
     const bytes = await fetchChecked(`${root}${file}`, files[file], root);
     totalBytes += bytes.byteLength;
-    if (totalBytes > 20_000_000) throw new Error("release exceeds 20000000 byte budget");
+    if (totalBytes > budgetBytes) throw new Error(`release exceeds ${budgetBytes} byte budget`);
     assets.set(file, bytes);
   }
   const modelBuffer = assets.get(config.model.file);
