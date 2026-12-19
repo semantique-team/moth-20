@@ -1,10 +1,9 @@
 """Publish the static browser demo as a Hugging Face Space.
 
 Assembles a staging directory from files that are already in the repository (the demo page, the JS
-runtime, the verified `runs/E-031/release/`, and the three ONNX Runtime files the WASM backend
-actually needs) and uploads it. Nothing is duplicated in the repo: only the page, the Semantique
-brand assets and the Space card are versioned; the 34 MB of binaries are copied from the release
-and `node_modules/` at build time.
+runtime, the verified `release/`, and the three ONNX Runtime files the WASM backend actually needs)
+and uploads it. Nothing is duplicated in the repo: only the page and the Space card are versioned,
+the 34 MB of binaries are copied from `release/` and `node_modules/` at build time.
 
     uv run python runs/E-022/publish_space.py --check          # stage + verify hashes, no network
     uv run python runs/E-022/publish_space.py --serve          # also serve it locally for testing
@@ -30,8 +29,8 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
 SPACE_SRC = REPO / "runs/E-024/space"
-RELEASE = REPO / "runs/E-031/release"
-RECORD = REPO / "runs/E-031/release-0.8.1.json"
+RELEASE = REPO / "release"
+RECORD = REPO / "runs/E-024/release-0.7.0.json"
 
 #: The demo page, its runtime, and the ORT build the WASM backend loads. `ort.wasm.min.mjs`
 #: dynamically imports `ort-wasm-simd-threaded.mjs`, which loads the `.wasm` — all three must sit
@@ -72,7 +71,7 @@ def sha256(path: Path) -> str:
     return digest.hexdigest()
 
 
-def stage(destination: Path, record_path: Path = RECORD, release_path: Path = RELEASE) -> dict:
+def stage(destination: Path) -> dict:
     """Build the Space tree; returns a report of what went in and whether it verifies."""
     if destination.exists():
         shutil.rmtree(destination)
@@ -80,7 +79,7 @@ def stage(destination: Path, record_path: Path = RECORD, release_path: Path = RE
     (destination / ORT_DIR).mkdir(parents=True)
 
     problems: list[str] = []
-    for name in ("index.html", "README.md", "semantique-logo.svg", "semantique-thumbnail.png"):
+    for name in ("index.html", "README.md", "semantique-logo.svg"):
         shutil.copy2(SPACE_SRC / name, destination / name)
     for name in LOGO_FILES:
         source = REPO / "docs" / "assets" / name
@@ -102,9 +101,9 @@ def stage(destination: Path, record_path: Path = RECORD, release_path: Path = RE
         shutil.copy2(source, destination / ORT_DIR / name)
 
     # The demo loads ./release/ and verifies these sha256 values in the browser before running.
-    record = json.loads(record_path.read_text(encoding="utf-8"))
+    record = json.loads(RECORD.read_text(encoding="utf-8"))
     for name in RELEASE_FILES:
-        source = release_path / name
+        source = RELEASE / name
         if not source.is_file():
             problems.append(f"missing {source}")
             continue
@@ -129,12 +128,10 @@ def main() -> int:
     parser.add_argument("--serve", action="store_true", help="serve the staged site locally")
     parser.add_argument("--dest", default=None, help="staging directory (default: a temp dir)")
     parser.add_argument("--private", action="store_true", help="create the Space private")
-    parser.add_argument("--record", default=str(RECORD), help="release record with hashes")
-    parser.add_argument("--release", default=str(RELEASE), help="release directory to stage")
     args = parser.parse_args()
 
     destination = Path(args.dest) if args.dest else Path(tempfile.mkdtemp(prefix="moth-space-"))
-    report = stage(destination, Path(args.record), Path(args.release))
+    report = stage(destination)
     print(json.dumps(report, indent=1))
     print(f"staged in {destination}")
     if report["problems"]:
