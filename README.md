@@ -1,8 +1,8 @@
 <img src="docs/assets/logo-tile.png" alt="Moth" width="76" align="left" hspace="16" vspace="4">
 
-# Moth-20 (`moth-stt`)
+# Moth-20
 
-**Moth-20** (released as `moth-stt` 0.8.1) — a very small, open **Italian + English code-switching speech-to-text** model: a
+**Moth-20** (release `0.8.1`, formerly named `moth-stt`) — a very small, open **Italian + English code-switching speech-to-text** model: a
 Whisper-tiny encoder (pretrained, MIT), **two additional transformer blocks** and a linear CTC head over a shared
 IT+EN SentencePiece BPE. **11.6 M parameters, 19.7 MB required model assets (0.8.1)**, running in a browser tab
 (ONNX Runtime Web / WASM) and on any CPU.
@@ -16,7 +16,7 @@ IT+EN SentencePiece BPE. **11.6 M parameters, 19.7 MB required model assets (0.8
 > [`ARCHIVE.md`](ARCHIVE.md) and the [archive handover](docs/20-archive-handover.md).
 
 [**Live demo**](https://semantique-team-moth-demo.static.hf.space) ·
-[**Weights**](https://huggingface.co/semantique-team/moth-stt) ·
+[**Weights**](https://huggingface.co/semantique-team/moth-20) ·
 [**Dataset**](https://huggingface.co/datasets/semantique-team/moth-cs) ·
 [Design docs](docs/README.md) · [Archive record](ARCHIVE.md) · [Experiment log](EXPERIMENTS.md)
 

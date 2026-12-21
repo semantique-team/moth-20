@@ -40,12 +40,12 @@ model-index:
 
 <img src="logo-tile.png" alt="Moth" width="88" />
 
-# Moth-20 (`moth-stt` 0.8.1) — Italian + English code-switching, 19.7 MB, CPU-only
+# Moth-20 (`0.8.1`) — Italian + English code-switching, 19.7 MB, CPU-only
 
-> **Published 2026-11-12** as a decode-only update. This is **Moth-20**, the 20 MB-class model
-> paired with [**MOTH-50**](https://huggingface.co/semantique-team/moth-50) (49.2 MB). The acoustic
-> graph is the published 0.8.0 model; only the trigram LM and the version string changed.
-> Repository slug and `moth-stt-0.8.1` identifier are unchanged.
+> **Published 2026-11-12** as a decode-only update. This is **Moth-20** (formerly `moth-stt`),
+> the 20 MB-class model paired with [**MOTH-50**](https://huggingface.co/semantique-team/moth-50)
+> (49.2 MB). The acoustic graph is the published 0.8.0 model; only the trigram LM and the version
+> string changed. Both GitHub and Hugging Face repos are now `semantique-team/moth-20`.
 
 A very small open **Italian + English code-switching** speech-to-text model: a Whisper-tiny
 encoder initialised from `openai/whisper-tiny` (MIT), **two additional transformer blocks** and a linear CTC head over
@@ -222,6 +222,6 @@ reused evaluation evidence, not fresh final tests.
   title  = {Moth-20: a 19.7 MB Italian-English code-switching speech-to-text model},
   author = {Semantique},
   year   = {2026},
-  url    = {https://huggingface.co/semantique-team/moth-stt}
+  url    = {https://huggingface.co/semantique-team/moth-20}
 }
 ```

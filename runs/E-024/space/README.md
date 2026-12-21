@@ -8,7 +8,7 @@ pinned: false
 thumbnail: https://huggingface.co/spaces/semantique-team/moth-demo/resolve/main/semantique-thumbnail.png
 short_description: A 19 MB code-switching STT model that runs on your device
 models:
-  - semantique-team/moth-stt
+  - semantique-team/moth-20
 license: apache-2.0
 ---
 
@@ -21,7 +21,7 @@ is fetched once and then runs on your machine through ONNX Runtime Web / WebAsse
 never leaves the tab, and the page keeps working if you disconnect after it has loaded.
 
 This Space serves the same artifact that is published at
-[`semantique-team/moth-stt`](https://huggingface.co/semantique-team/moth-stt), byte for byte, and
+[`semantique-team/moth-20`](https://huggingface.co/semantique-team/moth-20), byte for byte, and
 verifies every file's sha256 at load time before running it. The page follows the
 [Semantique](https://semantique-team.github.io/) visual language, including the wordmark and the
 square thumbnail used by the Space card.
@@ -55,5 +55,5 @@ exception is closed.
   higher (36.5 at 15 dB). A quiet room is fine; a loud café is not.
 - Max 30 s per recording. Speak one sentence at a time — the page splits on pauses, but pauses help.
 
-Numbers, limitations and provenance: [`semantique-team/moth-stt`](https://huggingface.co/semantique-team/moth-stt).
-Code: `github.com/semantique-team/moth-stt`. Apache-2.0; the initial encoder is `openai/whisper-tiny` (MIT).
+Numbers, limitations and provenance: [`semantique-team/moth-20`](https://huggingface.co/semantique-team/moth-20).
+Code: `github.com/semantique-team/moth-20`. Apache-2.0; the initial encoder is `openai/whisper-tiny` (MIT).

@@ -17,11 +17,11 @@ authors:
 version: 0.8.1
 date-released: 2026-11-12
 license: Apache-2.0
-url: "https://github.com/semantique-team/moth-stt"
-repository-code: "https://github.com/semantique-team/moth-stt"
+url: "https://github.com/semantique-team/moth-20"
+repository-code: "https://github.com/semantique-team/moth-20"
 identifiers:
   - type: url
-    value: "https://huggingface.co/semantique-team/moth-stt"
+    value: "https://huggingface.co/semantique-team/moth-20"
     description: "Model weights and browser demo package"
   - type: url
     value: "https://huggingface.co/datasets/semantique-team/moth-cs"

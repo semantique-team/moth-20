@@ -1,7 +1,7 @@
-# Archive record — Moth-20 (`moth-stt` 0.8.1)
+# Archive record — Moth-20 (`0.8.1`)
 
-**Status: model line frozen on 2026-11-16; GitHub repository unarchived on 2026-12-21** for
-`Moth-20` naming and documentation alignment. The 0.8.1 model weights and evaluation evidence are
+**Status: model line frozen on 2026-11-16; GitHub and Hugging Face repositories renamed from
+`moth-stt` to `moth-20` and unarchived on 2026-12-21** for naming and documentation alignment. The 0.8.1 model weights and evaluation evidence are
 unchanged; no new training is planned here. The 50 MB-class successor lives in
 [`semantique-team/moth-50`](https://github.com/semantique-team/moth-50) (`MOTH-50`).
 
@@ -9,7 +9,7 @@ unchanged; no new training is planned here. The 50 MB-class successor lives in
 
 | Artifact | Where | Version |
 |---|---|---|
-| Model weights, browser package, demo | <https://huggingface.co/semantique-team/moth-stt> | 0.8.1 |
+| Model weights, browser package, demo | <https://huggingface.co/semantique-team/moth-20> | 0.8.1 |
 | Live browser demo | <https://semantique-team-moth-demo.static.hf.space> | 0.8.1 |
 | Code, experiments, paper source | this repository | `v0.8.1` tag (see below) |
 | Recorded dataset | [semantique-team/moth-cs](https://huggingface.co/datasets/semantique-team/moth-cs) (public, v1.0.0) | CC-BY-4.0 |
