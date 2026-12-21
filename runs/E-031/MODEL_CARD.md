@@ -72,7 +72,7 @@ All numbers are WER / ETA (English-term accuracy) after the same text normalizat
 and evaluate every system here. Beam+LM decoding: beam 12, top-k 10, BPE trigram LM weight 0.55,
 per-token bonus 2.7.
 
-| Set | n | Moth 0.8.1 WER | ETA |
+| Set | n | Moth-20 WER | ETA |
 |---|---|---|---|
 | **Mixed test T, all speakers** | 600 | **24.08** | **55.23** |
 | **T, speaker S3 — no acoustic training audio; repeatedly evaluated** | 200 | **24.96** | **51.27** |
@@ -219,7 +219,7 @@ reused evaluation evidence, not fresh final tests.
 
 ```bibtex
 @misc{moth-stt-2026,
-  title  = {Moth: a 19.7 MB Italian-English code-switching speech-to-text model},
+  title  = {Moth-20: a 19.7 MB Italian-English code-switching speech-to-text model},
   author = {Semantique},
   year   = {2026},
   url    = {https://huggingface.co/semantique-team/moth-stt}
