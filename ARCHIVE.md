@@ -76,14 +76,15 @@ URL. The paper is a preprint; cite the arXiv version when it exists.
 
 ## What comes next
 
-A larger speech-to-text model in `semantique-team/moth-large` (folder scaffolded
-on 2026-11-16, not yet a git repository). It will:
+A larger 50 MB-class speech-to-text model (originally scaffolded as `moth-large`
+on 2026-11-16, shipped as [`semantique-team/moth-50`](https://github.com/semantique-team/moth-50)).
+It was set up to:
 
 - pin the dataset at `revision="v1.0.0"` and verify the manifest hashes;
 - reuse `stt/text.py`, `features.py`, `eval.py`, `decode.py` and `release.py`
   from this checkout at commit `f3ecd1b`, so the evaluation semantics are
   identical;
-- start a new `EXPERIMENTS.md` at E-001 and use moth 0.8.1 as the baseline;
+- start a new `EXPERIMENTS.md` at E-001 and use Moth-20 (`moth-stt` 0.8.1) as the baseline;
 - need new speakers and new sentences for a clean unseen-speaker test. S4 was
   never recorded; do not describe S3 as pristine.
 
