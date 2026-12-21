@@ -1,5 +1,5 @@
 ---
-title: Moth STT — Italian + English, in your browser
+title: Moth-20 — Italian + English, in your browser
 emoji: 🦋
 colorFrom: gray
 colorTo: gray
@@ -12,7 +12,7 @@ models:
 license: apache-2.0
 ---
 
-# Moth — live demo
+# Moth-20 — live demo
 
 Speech-to-text for **Italian with English words mixed in**, running **entirely in your browser**.
 
