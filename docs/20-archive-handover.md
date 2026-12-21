@@ -116,8 +116,9 @@ These are deliberately left to the maintainer because they change public state.
 ### 7.1 Tag and release — done 2026-11-16
 
 The annotated tag `v0.8.1` and the GitHub Release are published at
-<https://github.com/semantique-team/moth-stt/releases/tag/v0.8.1>. The
-repository was archived read-only on the same date.
+<https://github.com/semantique-team/moth-20/releases/tag/v0.8.1>. The
+repository was archived read-only on the same date (later unarchived and renamed
+from `moth-stt` to `moth-20` on 2026-12-21 for naming and documentation alignment).
 
 Commands used:
 

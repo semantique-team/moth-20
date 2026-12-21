@@ -29,7 +29,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://huggingface.co/semantique-team/moth-stt",
+      "identifier": "https://huggingface.co/semantique-team/moth-20",
       "relation": "isSupplementedBy",
       "scheme": "url"
     },

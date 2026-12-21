@@ -76,10 +76,10 @@ as a Python package, but its wheel is not a model-weight distribution: release a
 are separate.
 
 Obtain the complete authorized published bundle from
-[the model repository](https://huggingface.co/semantique-team/moth-stt), preserving all
+[the model repository](https://huggingface.co/semantique-team/moth-20), preserving all
 seven files below under `release/`. Use immutable **0.8.1 HF revision
 `1257327e3622f3ac6c5653a32f87b793049c36b7`**, e.g.
-[`config.json` at that revision](https://huggingface.co/semantique-team/moth-stt/resolve/1257327e3622f3ac6c5653a32f87b793049c36b7/config.json),
+[`config.json` at that revision](https://huggingface.co/semantique-team/moth-20/resolve/1257327e3622f3ac6c5653a32f87b793049c36b7/config.json),
 and verify all seven hashes against the trusted
 [0.8.1 release record](../../runs/E-031/release-0.8.1.json), not mutable remote `main`.
 Downloading is separate and was not performed in this documentary audit.
