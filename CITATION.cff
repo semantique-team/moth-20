@@ -1,9 +1,9 @@
 cff-version: 1.2.0
-message: "If you use Moth, please cite this software record and the paper."
+message: "If you use Moth-20 (moth-stt), please cite this software record and the paper."
 type: software
-title: "Moth: a 19.7 MB Italian–English code-switching speech recognizer"
+title: "Moth-20: a 19.7 MB Italian–English code-switching speech recognizer"
 abstract: >-
-  Moth is a very small open Italian + English code-switching speech-to-text
+  Moth-20 (moth-stt) is a very small open Italian + English code-switching speech-to-text
   model: a pretrained Whisper-tiny encoder, two additional transformer blocks
   and a linear CTC head over a shared IT+EN SentencePiece BPE. Release 0.8.1 is
   an 11.9 MB INT8 ONNX graph in a 19.71 MB package and runs in the browser via

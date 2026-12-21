@@ -1,8 +1,8 @@
 # STATUS — snapshot per riprendere i lavori
 
-> **ARCHIVIATO 2026-11-16.** Questo checkout è congelato su **0.8.1**. Il modello
+> **Model line frozen 2026-11-16; repo unarchived 2026-12-21 (`Moth-20`).** Questo checkout è congelato su **0.8.1** (**Moth-20**). Il modello
 > è pubblicato, il paper è scritto, il dataset è in `../moth-cs-dataset` (v1.0.0)
-> e il prossimo modello in `../moth-large`. Non ripartire da qui: leggi
+> e il successore da 50 MB in `../moth-50` (**MOTH-50**). Non ripartire da qui: leggi
 > [`ARCHIVE.md`](ARCHIVE.md) e [`docs/20-archive-handover.md`](docs/20-archive-handover.md).
 > Le voci sotto restano la cronologia delle decisioni, non una lista di task.
 

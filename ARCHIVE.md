@@ -1,9 +1,9 @@
-# Archive record — Moth 0.8.1
+# Archive record — Moth-20 (`moth-stt` 0.8.1)
 
-**Status: frozen on 2026-11-16.** The model is released and the paper is written;
-this checkout is the record of how 0.8.1 was built and measured. No new training
-or model changes are planned here. A larger model will live in a separate
-repository and will consume the recorded dataset, not this codebase.
+**Status: model line frozen on 2026-11-16; GitHub repository unarchived on 2026-12-21** for
+`Moth-20` naming and documentation alignment. The 0.8.1 model weights and evaluation evidence are
+unchanged; no new training is planned here. The 50 MB-class successor lives in
+[`semantique-team/moth-50`](https://github.com/semantique-team/moth-50) (`MOTH-50`).
 
 ## What is released
 
@@ -60,7 +60,7 @@ retrain the model.
 - [x] `data/SOURCES.md` and `docs/20-archive-handover.md`.
 - [x] Local caches and reproducible checkpoints removed.
 - [x] Annotated git tag `v0.8.1` and GitHub Release (2026-11-16).
-- [x] GitHub repository archived (read-only, 2026-11-16).
+- [x] GitHub repository archived (read-only, 2026-11-16; later unarchived on 2026-12-21 for `Moth-20` naming and docs alignment).
 - [ ] Zenodo software DOI and dataset DOI.
 - [x] Dataset v1.0.0 published publicly at `semantique-team/moth-cs` (2026-11-16).
 - [ ] arXiv submission / v2 with the dataset DOI in the artifacts paragraph.

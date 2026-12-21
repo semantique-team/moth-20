@@ -1,6 +1,6 @@
-# Moth paper
+# Moth-20 paper
 
-LaTeX source for the preprint **Moth: A 19.7 MB Italian–English Code-Switching
+LaTeX source for the preprint **Moth-20: A 19.7 MB Italian–English Code-Switching
 Speech Recognizer Built on a Pretrained Whisper-Tiny Encoder**.
 
 The paper is an empirical system/case-study report. It deliberately states the
